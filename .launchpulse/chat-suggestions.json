@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-20T18:35:00.000Z",
+  "suggestions": [
+    {
+      "id": "build-blog-home",
+      "label": "Design the blog home",
+      "prompt": "Replace the starter home page with a designed Arabic (RTL) home page for the Ahl al-Hadith wa al-Sunnah blog, with sections for featured articles, the book library, and videos."
+    },
+    {
+      "id": "add-book-library",
+      "label": "Add book library",
+      "prompt": "Build a book library page where visitors can browse, search and download books, and the admin can add new books."
+    },
+    {
+      "id": "add-articles-videos",
+      "label": "Add articles and videos",
+      "prompt": "Add pages for publishing articles and embedding videos, with categories and a simple admin form to create them."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Session 2026-12-20: Preview offline fix
+- Cause: backend/package.json and vitereact/package.json were empty stubs (no deps, no dev script), so neither server could start.
+- Fix: rebuilt both package.json files from source imports. Backend: type=module, scripts dev/start (tsx), express@4 (code uses '/api/auth/*'), typescript@5 (ts-jest needs <7). Frontend: vite + react + radix + tailwind@3 etc, typescript@5, install with --legacy-peer-deps.
+- Servers: backend `cd /app/backend && npm run dev` (port 3000), frontend `npm run dev -- --host 0.0.0.0` (port 5173). init.sh does both.
+- Verified: GET :3000/api/health -> ok/database ready; :5173 serves app shell, modules compile.
+- Note: always cd explicitly before npm install (wrong-dir installs polluted backend once).
