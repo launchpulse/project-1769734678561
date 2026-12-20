@@ -1,21 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T18:35:00.000Z",
+  "generatedAt": "2026-12-20T12:00:00.000Z",
   "suggestions": [
-    {
-      "id": "build-blog-home",
-      "label": "Design the blog home",
-      "prompt": "Replace the starter home page with a designed Arabic (RTL) home page for the Ahl al-Hadith wa al-Sunnah blog, with sections for featured articles, the book library, and videos."
-    },
-    {
-      "id": "add-book-library",
-      "label": "Add book library",
-      "prompt": "Build a book library page where visitors can browse, search and download books, and the admin can add new books."
-    },
-    {
-      "id": "add-articles-videos",
-      "label": "Add articles and videos",
-      "prompt": "Add pages for publishing articles and embedding videos, with categories and a simple admin form to create them."
-    }
+    {"id":"store-content-in-database","label":"Save content in database","prompt":"Store books, articles and videos in the database and load them on the home page instead of sample content."},
+    {"id":"add-admin-publishing","label":"Add publishing page","prompt":"Add an admin page after login where I can add, edit and delete books, articles and videos."},
+    {"id":"add-article-pages","label":"Full article pages","prompt":"Give every article its own full page with the complete text, and make video cards play real videos."}
   ]
 }

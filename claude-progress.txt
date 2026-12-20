@@ -4,3 +4,9 @@ Session 2026-12-20: Preview offline fix
 - Servers: backend `cd /app/backend && npm run dev` (port 3000), frontend `npm run dev -- --host 0.0.0.0` (port 5173). init.sh does both.
 - Verified: GET :3000/api/health -> ok/database ready; :5173 serves app shell, modules compile.
 - Note: always cd explicitly before npm install (wrong-dir installs polluted backend once).
+
+Session 2026-12-20: Real home page (no login as landing)
+- Replaced placeholder UV_Home with Arabic RTL blog home: header, hero + search + category chips, library (CSS book covers), articles list, video tiles, detail dialog. Sample data inline (no content tables in DB yet).
+- Login stays at /login, linked as small "دخول" in header. Fonts Amiri + IBM Plex Sans Arabic; accent deepened to green, added --gold token (index.css, tailwind.config.js). index.html now lang=ar dir=rtl.
+- Verified: tsc clean for UV_Home, :5173 serves shell + module, :3000/api/health ok. No browser screenshot available (agent-browser missing).
+- Next: back content with DB tables + admin add/edit, real book files/video URLs.
